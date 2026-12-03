@@ -1,0 +1,11 @@
+# cse180/.gitignore
+
+# Archives and direction files
+*.pdf
+*.zip
+lab4/CSE180_F26_Lab4.docx
+Week 1.pptx
+
+# Python cache
+__pycache__/
+*.pyc

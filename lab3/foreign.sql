@@ -1,0 +1,21 @@
+-- foreign.sql
+
+ALTER TABLE Contract
+ADD CONSTRAINT contractMissionFK
+FOREIGN KEY (missionID) REFERENCES Mission(missionID)
+ON DELETE SET NULL
+ON UPDATE CASCADE;
+
+ALTER TABLE PayloadIntegration
+ADD CONSTRAINT integrationPayloadFK
+FOREIGN KEY (payloadID) REFERENCES Payload(payloadID)
+ON DELETE RESTRICT
+ON UPDATE CASCADE;
+
+ALTER TABLE PayloadIntegration
+ADD CONSTRAINT integrationContractFK
+FOREIGN KEY (contractID) REFERENCES Contract(contractID)
+ON DELETE CASCADE
+ON UPDATE CASCADE;
+
+
